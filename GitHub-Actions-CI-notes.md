@@ -1,0 +1,1 @@
+# Notes about GitHub Actions CI
